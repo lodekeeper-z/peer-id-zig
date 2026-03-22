@@ -1,0 +1,21 @@
+.{
+    .name = .peer_id,
+    .version = "0.0.0",
+    .fingerprint = 0x20d91db4f12472bc,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .zmultiformats = .{
+            .url = "git+https://github.com/lodekeeper-z/multiformats-zig?ref=chore/zig-0.16#35c35610cf2206c749d2c6b9e622df86b552b30e",
+            .hash = "zmultiformats-0.1.0-yjvchrd2BADwrCLFK73hP4--MnCbv1ZlCCsHE2FU7VQo",
+        },
+        .gremlin = .{
+            .url = "git+https://github.com/lodekeeper-z/gremlin.zig?ref=chore/zig-0.16#ad39c9eadf33d1e64edd717fe354daf3dbcaaf24",
+            .hash = "gremlin-0.1.0-E2s91ZbqEgAiaqZcBf292Yf5zDpdUOKpI1V2NlsdQ7E2",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
